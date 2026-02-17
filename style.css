@@ -1,0 +1,127 @@
+body{
+    background-image: url(1567679.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.one{
+    background-color: aqua;
+    color: #000;
+    padding: 8px 5px;
+    border: solid 5px blue;
+    border-radius: 20px;
+}
+h1{
+    text-align: center;
+}
+.one  p{
+    text-align: right;
+    padding-right: 10px;
+}
+.two{
+    text-align: center;
+}
+.two > img{
+    border-radius: 150px;
+    width: 300px;
+    height: 300px;
+    margin-top: 30px;
+}
+.image:hover{
+    transform: rotate(360deg) scale(1.5);
+    transition-duration: 1s;
+    cursor: pointer;
+}
+
+
+.four{
+        display: block;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        border: solid 2px gray;
+        width: 400px;
+        padding: 20px;
+        background-color: cadetblue;
+        border-radius: 10px;
+       
+}
+.four:hover{
+  cursor: pointer;
+  transform: translateX(400px)  scale(1.5);
+  transition-duration: 2s;
+  background-color:darkblue;
+  border-color: red ;
+  border-width:4px;
+  color: #fff;
+}
+  
+
+.three{
+        display: block;
+        margin-top: 20px;
+        border: solid 2px gray;
+        width: 400px;
+        padding: 20px;
+        background-color: cadetblue;
+        margin-left: 33.3%;
+        border-radius: 10px;
+}
+.three:hover{
+  cursor: pointer;
+  transform:scale(1.5);
+  transition-duration: 2s;
+  background-color:darkblue;
+  border-color: red ;
+  border-width:4px;
+  color: #fff;
+}
+.five{
+        display: block;
+        margin-top: 20px;
+        border: solid 2px gray;
+        width: 400px;
+        padding: 20px;
+        background-color: cadetblue;
+        margin-left: 66.6%;
+        border-radius: 10px;
+}
+.five:hover{
+  cursor: pointer;
+  transform: translateX(-400px)  scale(1.5);
+  transition-duration: 2s;
+  background-color:darkblue;
+  border-color: red ;
+  border-width:4px;
+  color: #fff;
+}
+.six{
+    margin-top: 50px;
+    text-align: center;
+    background-color: aqua;
+    padding: 20px;
+    border: solid 5px blue;
+    border-radius: 20px;
+    
+}
+footer  p{
+   text-decoration-line: none;
+}
+div a[title]{
+    text-decoration: none;
+    padding: 2px;
+     color: #fff;
+   
+}
+.seven{
+    margin: 3px;
+    border: solid 2px  #0077B5;
+    display: inline-block;
+    background-color: #0077B5;
+   
+}
+.eight{
+    margin: 3px;
+    border: solid 2px #C13584;
+    display: inline-block;
+    background-color: #E1306C;
+}
